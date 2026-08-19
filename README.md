@@ -1,3 +1,5 @@
+
+
 # TailFun
 
 Recursos gratuitos para proyectos tailwindCSS: Botones, alertas, dropdown, collapse, modal, búsqueda inteligente, etc.
@@ -5,5 +7,5 @@ Recursos gratuitos para proyectos tailwindCSS: Botones, alertas, dropdown, colla
 Ver ejemplos de uso
 
 ## Uso
-Incluir: tailfun.js, tailfun.css, html.php
+Incluir: tailFun.js, tailFun.css, html.php
 Requiere: tailwindCSS, jQuery
